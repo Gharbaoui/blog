@@ -1,7 +1,7 @@
 ---
 title: 'min/max in multi variable calc'
 date: 2024-09-10T16:50:23Z
-draft: true
+draft: false
 ---
 
 well i was playing around with some multivariable functions, 
