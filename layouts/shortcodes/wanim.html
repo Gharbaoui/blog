@@ -1,0 +1,8 @@
+{{- $quality := .Get "quality" | default "-qm" -}}
+
+<wanim-scene quality="{{ $quality }}">
+  <script type="text/x-python">
+{{ .Inner }}
+  </script>
+</wanim-scene>
+

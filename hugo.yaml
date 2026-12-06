@@ -1,19 +1,24 @@
 baseURL: "https://gharbaoui.github.io/"
-languageCode: en-us
+locale: en-US
 title: What I Understood
 theme: PaperMod
 
 params:
+  author: "Mohamed El Gharbaoui"
+
   footer:
     hideCopyright: false
+
   homeInfoParams:
     Title: "HI"
-    Content: Welcome to my blog! I hope you find the information here useful.
+    Content: "Welcome to my blog! I hope you find the information here useful."
+
   socialIcons:
     - name: linkedin
       url: "https://linkedin.com/in/mohamed-el-gharbaoui-964022199"
     - name: github
       url: "https://github.com/gharbaoui/"
+
   math: true
   defaultTheme: auto
 
@@ -21,15 +26,14 @@ params:
     LinkFullImages: true
 
   ShowBreadCrumbs: true
-
-  ShowShareButtons: true
+  ShowShareButtons: false
 
 markup:
   goldmark:
     renderer:
-      unsafe: true  # Enable raw HTML in Markdown files
+      unsafe: true
     extensions:
-      typographer: true  # Enable typographic enhancements
+      typographer: true
 
 menu:
   main:
